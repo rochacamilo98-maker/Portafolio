@@ -18,7 +18,7 @@
 }
 
 body {
-    background: url(../assets/imagenes/mapa.jpeg);
+    background: url(../assets/fonts/mapa.jpeg);
     background-size: cover;
     background-position: center;
     color: var(--white);
@@ -40,6 +40,7 @@ h1, h2, h3 {
     align-items: center;
     position: relative;
     overflow: hidden;
+    gap: 40px;
 }
 
 
@@ -51,14 +52,12 @@ h1, h2, h3 {
 
     position: relative;
 
-    width: 500px;
-    height: 500px;
-
+    width: 600px;
+    height: 550px;
+    transform: translate(0px, -22px);
     display: flex;
     justify-content: center;
     align-items: center;
-    transform: translate(-198.8px, -23px);
-        position: relative;
 }
 
 .compass-image {
@@ -90,7 +89,7 @@ h1, h2, h3 {
     justify-content: center;
     align-items: center;
 
-    background: rgba(0, 0, 0, 0.75);
+    background: var(--gold);
     transition: all 0.3s ease;
     border-radius: 50%;
     border: 2px solid #d4af37;
@@ -101,6 +100,13 @@ h1, h2, h3 {
     color: #000;
     box-shadow: 0 0 15px rgb(192, 192, 192);
     border: 2px solid #000;
+}
+
+.nav-point img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    display: block;
 }
 
 .north {
@@ -132,20 +138,21 @@ h1, h2, h3 {
 ================================= */
 
 .brand {
-    text-align: center;
+    position: absolute;
+    top: 40px;
+    left: 50px;
+
+    text-align: left;
     color: #d4af37;
+    z-index: 2;
 }
 
 .brand h1 {
-    font-size: 40px;
-    /* tamaño */
-    letter-spacing: 5px;
-    margin-bottom: 10px;
     font-family: 'Cinzel', serif;
+    font-size: 40px;
     font-weight: 600;
-    letter-spacing: 6px;
-
-
+    letter-spacing: 5px;
+    margin-bottom: 15px;
 }
 
 .brand p {
@@ -154,4 +161,24 @@ h1, h2, h3 {
     color: #b8a36a;
     font-family: 'Eagle Lake', cursive;
     font-weight: 400;
+}
+
+/* =================================
+   5. decorados 
+================================= */
+
+.coordinates {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    font-family: 'Eagle Lake', cursive;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #b8a36a;
+    opacity: 0.75;
 }
