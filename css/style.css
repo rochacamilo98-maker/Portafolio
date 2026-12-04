@@ -1,0 +1,100 @@
+
+/* =================================
+   1. CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #101114;
+    --dark: #1b1b1b;
+    --gold: #c6a45b;
+    --gold-light: #e9d8ae;
+    --white: #f0eee8;
+}
+
+body {
+    background: url(../assets/imagenes/mapa.jpeg);
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    font-family: Arial, sans-serif;
+}
+
+/* =================================
+   2. PORTADA
+================================= */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* =================================
+   3. CONTENEDOR DE LA BRÚJULA
+================================= */
+
+.compass-container {
+
+    position: relative;
+
+    width: 500px;
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translate(-198.8px, -23px);
+        position: relative;
+}
+
+.compass-image {
+    width: 370px;
+    height: auto;
+    display: block;
+
+}
+
+.compass-navigation {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.nav-point {
+    position: absolute;
+    pointer-events: auto;
+}
+
+.north {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.south {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.east {
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+.west {
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+}
