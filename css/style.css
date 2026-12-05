@@ -54,7 +54,7 @@ h1, h2, h3 {
 
     width: 600px;
     height: 550px;
-    transform: translate(0px, -22px);
+    transform: translate(22px, -22px);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -73,63 +73,60 @@ h1, h2, h3 {
     pointer-events: none;
 }
 
+/* botones de navegación */
+
 .nav-point {
     position: absolute;
     pointer-events: auto;
 
-    color: #d4af37;
     text-decoration: none;
     font-size: 30px;
     font-weight: bold;
 
     padding: 12px;
-    width: 42px;
-    height: 42px;
+    width: 20px;
+    height: 20px;
     display: flex;
     justify-content: center;
     align-items: center;
-
-    background: var(--gold);
     transition: all 0.3s ease;
-    border-radius: 50%;
-    border: 2px solid #d4af37;
 }
 
 .nav-point:hover {
-    background: #d4af37;
-    color: #000;
-    box-shadow: 0 0 15px rgb(192, 192, 192);
-    border: 2px solid #000;
+    border-radius: 50%;
+    background-color: var(--gold);
+    box-shadow:  0 0 100px rgb(255, 255, 255);
+    transform: scale(1.1); /* Aumenta un 20% sin mover los elementos cercanos */
 }
 
 .nav-point img {
-    width: 42px;
-    height: 42px;
+    width: 170px;
+    height: 170px;
     object-fit: contain;
     display: block;
 }
 
 .north {
-    top: 0;
+    top: 47px;
     left: 50%;
     transform: translateX(-50%);
 }
 
 .south {
-    bottom: 0;
+    bottom: 10px;
     left: 50%;
     transform: translateX(-50%);
 }
 
 .east {
     top: 50%;
-    right: 0;
+    right: 20px;
     transform: translateY(-50%);
 }
 
 .west {
-    top: 50%;
-    left: 0;
+    top: 49%;
+    left: 27px;
     transform: translateY(-50%);
 }
 
