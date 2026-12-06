@@ -54,7 +54,7 @@ h1, h2, h3 {
 
     width: 600px;
     height: 550px;
-    transform: translate(22px, -22px);
+    transform: translate(3px, -23px);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -119,14 +119,14 @@ h1, h2, h3 {
 }
 
 .east {
-    top: 50%;
+    top: 49.5%;
     right: 20px;
     transform: translateY(-50%);
 }
 
 .west {
-    top: 49%;
-    left: 27px;
+    top: 48.5%;
+    left: 29.5px;
     transform: translateY(-50%);
 }
 
@@ -153,13 +153,59 @@ h1, h2, h3 {
 }
 
 .brand p {
-    font-size: 10px;
+    font-size: 14px;
     letter-spacing: 5px;
     color: #b8a36a;
     font-family: 'Eagle Lake', cursive;
     font-weight: 400;
 }
 
+
+ /* PALABRAS DE BIENVENIDA */
+
+.prest {
+    position: absolute;
+    right: 70px;
+    top: 20%;
+    transform: translateY(-40%);
+
+    width: 340px;
+    text-align: center;
+
+    color: var(--white);
+    z-index: 2;
+}
+
+.prest h2 {
+    font-size: 22px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.prest h3 {
+    font-size: 19px;
+    line-height: 1.5;
+    color: var(--gold-light);
+    margin-bottom: 20px;
+}
+
+.prest p {
+    font-family: 'Eagle Lake', cursive;
+    font-size: 14px;
+    line-height: 2;
+    color: var(--white);
+    opacity: 0.85;
+    margin-bottom: 25px;
+}
+
+.prest span {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--gold);
+}
 /* =================================
    5. decorados 
 ================================= */
@@ -178,4 +224,128 @@ h1, h2, h3 {
     letter-spacing: 2px;
     color: #b8a36a;
     opacity: 0.75;
+}
+
+    /* ROMBOS LUMINOSOS */
+
+.light-diamond {
+    position: absolute;
+
+    width: 12px;
+    height: 12px;
+    opacity: 0.9;
+    background: linear-gradient(
+        200deg,
+        #fcf6dfb9,
+        #eddba6,
+        #dcbf74
+    );
+
+    transform: rotate(45deg);
+    border-radius: 1px;
+
+    box-shadow:
+        0 0 15px #e9c46a,
+        0 0 29px #d4a443,
+        0 0 45px rgba(224, 179, 89, 0.5);
+}
+
+.north-light {
+    top: 88px;
+    left: 49%;
+}
+
+.south-light {
+    bottom: 85px;
+    left: 49%;
+}
+
+.east-light {
+    right: 107px;
+    top: 48.5%;
+}
+
+.west-light {
+    left: 107px;
+    top: 48.5%;
+}
+
+/* timon */
+
+.timon-container {
+    position: absolute;
+    bottom: -28%;
+    right: 70px;
+
+    width: 150px;
+
+    opacity: 0.7;
+    z-index: 1;
+}
+
+.timon-container img {
+    width: 300%;
+    height: auto;
+    display: block;
+}
+
+/* barco */
+.barco-container {
+    position: absolute;
+    bottom: 35%;
+    left: 200px;
+
+    width: 150px;
+    box-shadow: 0 0 100px rgba(0, 0, 0, 0.5);
+    background-color: rgba(0, 0, 0, 0.205);
+    border-radius: 50px;
+    opacity: 0.38;
+    z-index: 1;
+}
+
+.barco-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Líneas decorativas */
+
+.lines {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.lines span {
+    width: 110px;
+    height: 5px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        var(--gold),
+        transparent
+    );
+}
+
+.lines .lspan_1 {
+    width: 12px;
+    height: 12px;
+    opacity: 0.9;
+    background: linear-gradient(
+        200deg,
+        #575767b9,
+        #2f2f54,
+        #173156
+    );
+
+    transform: rotate(45deg);
+    border-radius: 1px;
+
+    box-shadow:
+        0 0 15px #e9c46a,
+        0 0 29px #d4a443,
+        0 0 45px rgba(224, 179, 89, 0.5);
 }
