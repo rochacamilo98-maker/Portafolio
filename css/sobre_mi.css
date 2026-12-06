@@ -1,0 +1,286 @@
+/* =================================
+   1. CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #101114;
+    --dark: #1b1b1b;
+    --gold: #c6a45b;
+    --gold-light: #e9d8ae;
+    --white: #f0eee8;
+    --marron: #5c3a21;
+}
+
+body {
+    background: url(../assets/fonts/fonts_sobre_mi.jpeg);
+    background-color: var(--marron);
+    color: #3b2616;
+    font-family: 'Eagle Lake', cursive;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Cinzel', serif;
+}
+
+/* =================================
+   2. ESCENARIO DEL DIARIO
+================================= */
+
+.diary-scene {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+    perspective: 1200px;
+}
+
+/* =================================
+   3. CONTENEDOR DEL LIBRO
+================================= */
+
+.diary {
+    width: clamp(640px, 50vw, 880px);
+    aspect-ratio: 4 / 3;
+
+    position: relative;
+
+}
+
+
+   /* PORTADA DEL LIBRO */
+
+
+.diary-cover {
+    position: absolute;
+    top: 0;
+    left: 50%;
+
+    width: 50%;
+    height: 100%;
+
+    /* Cubierta de cuero */
+    background: url(../assets/imagenes/portada_libro.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* Bordes */
+    border: 2px solid #8b6635;
+    border-radius: 8px;
+
+    /* Posición sobre las páginas */
+    z-index: 2;
+    /* Preparación para la apertura */
+    transform-origin: left center;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+    transition: transform 1.5s ease-in-out;
+    box-shadow:
+        5px 5px 10px rgba(0, 0, 0, 0.5),
+        10px 12px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* PÁGINAS INTERIORES */
+
+.diary-pages {
+    position: absolute;
+    inset: 0;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3px;
+    background: url(../assets/fonts/cuero.jpeg);
+    padding: 25px 18px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 4px solid #362712;
+    border-radius: 8px;
+
+    box-shadow:
+        inset 0 0 15px rgba(70, 43, 19, 0.25);
+
+    z-index: 1;
+
+    /* Profundidad de las páginas */
+
+box-shadow:
+    inset 0 0 15px rgba(70, 43, 19, 0.25),
+    inset -8px 0 12px rgba(80, 50, 20, 0.25),
+    4px 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* Página izquierda */
+.left-pages {
+    box-shadow: inset -8px 0 12px rgba(80, 50, 20, 0.15);
+    background: url(../assets/fonts/papiro.jpeg);
+}
+
+/* Página derecha */
+.right-pages {
+    box-shadow: inset 8px 0 12px rgba(80, 50, 20, 0.15);
+    background: url(../assets/fonts/papiro.jpeg);
+}
+/* CONTENIDO DE LAS PÁGINAS */
+
+.diary-content {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    overflow-y: auto;
+
+    font-family: 'Eagle Lake', cursive;
+}
+
+/* ENCABEZADO DEL DIARIO */
+
+.diary-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.diary-header h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    color: #68451f;
+}
+
+.diary-header span {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #80633c;
+}
+
+/* PRESENTACIÓN */
+
+.diary-intro {
+    margin-top: 30px;
+}
+
+.diary-intro h3 {
+    font-size: 17px;
+    color: #68451f;
+    margin-bottom: 15px;
+}
+
+.diary-intro p {
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* =================================
+   4. MARCO ORNAMENTAL
+================================= */
+
+.diary-frame {
+    position: absolute;
+    inset: 0;
+
+    border: 4px solid #8b6635;
+    border-radius: 8px;
+
+    pointer-events: none;
+}
+
+/* =================================
+   5. TÍTULO DE LA PORTADA
+================================= */
+
+.diary-title {
+    position: absolute;
+
+    top: 20%;
+    left: 55%;
+    transform: translateX(-50%);
+
+    width: 85%;
+    text-align: center;
+
+    color: var(--gold-light);
+
+    text-shadow:
+        1px 1px 2px #331b01,
+        0 0 8px rgba(222, 185, 21, 0.4);
+    backface-visibility: hidden;
+}
+
+.diary-title h1 {
+    font-size: clamp(24px, 3vw, 38px);
+    font-weight: 700;
+}
+
+.diary-title h2 {
+    font-size: clamp(14px, 1.8vw, 21px);
+    font-weight: 500;
+}
+
+.diary-title img {
+    width: 300px;
+    height: auto;
+    top: -100px;
+    left: -5px;
+    position: absolute;
+}
+
+/* =================================
+   ESTADO: DIARIO ABIERTO
+================================= */
+
+.diary.open .diary-cover {
+    transform: rotateY(-160deg);
+}
+
+/* LIBRO CERRADO */
+.diary:not(.open) .left-pages {
+    visibility: hidden;
+    transition-delay: 0.68s;
+}
+
+.diary:not(.open) .right-pages {
+    visibility: hidden;
+    transition-delay: 2s;
+}
+
+.diary:not(.open) .diary-pages {
+    visibility: hidden;
+    transition-delay: 0.68s;
+}
+
+
+
+
+/* LIBRO ABIERTO */
+
+.diary.open .left-pages {
+    visibility: visible;
+    transition-delay: 0.9s;
+}
+
+.diary.open .right-pages {
+    visibility: visible;
+    transition-delay: 0s;
+}
+
+.diary.open .diary-pages {
+    visibility: visible;
+    transition-delay: 0.9s;
+}
