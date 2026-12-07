@@ -336,11 +336,10 @@ h1, h2, h3 {
     opacity: 0.9;
     background: linear-gradient(
         200deg,
-        #575767b9,
-        #2f2f54,
-        #173156
+        #e4e0beb9,
+        #d3bf49,
+        #dbb11a
     );
-
     transform: rotate(45deg);
     border-radius: 1px;
 

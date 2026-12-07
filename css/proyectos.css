@@ -33,9 +33,10 @@ h1, h2, h3 {
 ================================= */
 
 .projects-hero {
-    min-height: 20vh;
+    height: 20vh;
     background: var(--black);
 
+    min-height: 0;
     position: relative;
 
 
@@ -67,7 +68,9 @@ h1, h2, h3 {
 ================================= */
 
 .treasure-map {
-    min-height: 80vh;
+    height: 80vh;
+    min-height: 0;
+    overflow: hidden;
 
     background-image: url("../assets/fonts/one_piece.jpeg");
     background-size: cover;
@@ -78,6 +81,8 @@ h1, h2, h3 {
 }
 
 .treasure-container {
+    position: relative;
+    width: 100%;
     height: 100%;
 
     display: flex;
@@ -161,8 +166,8 @@ h1, h2, h3 {
 }
 
 .lines .lspan_1 {
-    width: 12px;
-    height: 12px;
+    width: 14px;
+    height: 14px;
     opacity: 0.9;
     background: linear-gradient(
         200deg,
@@ -191,6 +196,8 @@ h1, h2, h3 {
     box-shadow: #dbb11a;
     transition: transform 0.3s ease, filter 0.3s ease;
     filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.5));
+    opacity: 0.8;
+    transition: opacity 0.6s ease, transform 0.6s ease;
 }
 
 .treasure-chest:hover {
@@ -198,3 +205,64 @@ h1, h2, h3 {
     filter: drop-shadow(0 0 12px rgba(198, 164, 91, 0.7));
 }
 
+/* Desaparición del cofre */
+
+.treasure-chest.disappear {
+    opacity: 0;
+    transform: scale(15);
+    pointer-events: none;
+}
+
+/* =================================
+   7. INVENTARIO DE PROYECTOS
+================================= */
+
+.project-inventory {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    padding: 20px;
+    gap: 20px;
+
+    opacity: 0;
+    visibility: hidden;
+
+    overflow-y: auto;
+
+    transition: opacity 0.8s ease;
+}
+
+
+.project-inventory.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* =================================
+   FICHAS DEL INVENTARIO
+================================= */
+
+.project-card {
+    width: 220px;
+    min-height: 280px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+
+    background: rgba(27, 27, 27, 0.92);
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+
+    box-shadow:
+        0 0 10px rgba(198, 164, 91, 0.2),
+        inset 0 0 15px rgba(198, 164, 91, 0.08);
+}
