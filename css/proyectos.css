@@ -1,0 +1,200 @@
+
+/* =================================
+   1. CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #030714;
+    --dark: #1b1b1b;
+    --gold: #c6a45b;
+    --gold-light: #e9d8ae;
+    --white: #f5f0e6;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Eagle Lake', cursive;
+}
+
+h1, h2, h3 {
+    font-family: 'Cinzel', serif;
+}
+
+
+/* =================================
+   2. PRESENTACIÓN SUPERIOR
+================================= */
+
+.projects-hero {
+    min-height: 20vh;
+    background: var(--black);
+
+    position: relative;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.projects-intro h1 {
+    color: var(--gold-light);
+    font-size: 2.8rem;
+    margin-bottom: 18px;
+}
+
+.projects-intro p {
+    color: var(--gold);
+    font-size: 1rem;
+}
+
+.projects-img {
+    position: relative;
+}
+
+/* =================================
+   3. MAPA DEL TESORO
+================================= */
+
+.treasure-map {
+    min-height: 80vh;
+
+    background-image: url("../assets/fonts/one_piece.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+.treasure-container {
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =================================
+   4. decoraciones 
+================================= */
+
+.hero-decorations {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.corner {
+    position: absolute;
+    width: 90px;
+    height: auto;
+    opacity: 0.85;
+}
+
+.corner.tl {
+    top: 0;
+    left: 0;
+    rotate: 180deg;
+}
+
+.corner.tr {
+    top: 0;
+    right: 0;
+    rotate: 270deg;
+}
+
+.corner.bl {
+    bottom: 0;
+    left: 0;
+    rotate: 90deg;
+}
+
+.corner.br {
+    bottom: 0;
+    right: 0;
+}
+
+.money {
+    position: absolute;
+    width: 250px;
+    height: auto;
+    opacity: 0.85;
+    bottom:-18px;
+}
+
+.money.derecha{
+    right: 10%;
+}
+
+.money.izquierda{
+    left: 10%;
+}
+
+.lines {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 12px;
+}
+
+.lines span {
+    width: 220px;
+    height: 7px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        var(--gold),
+        transparent
+    );
+}
+
+.lines .lspan_1 {
+    width: 12px;
+    height: 12px;
+    opacity: 0.9;
+    background: linear-gradient(
+        200deg,
+        #e4e0beb9,
+        #d3bf49,
+        #dbb11a
+    );
+
+    transform: rotate(45deg);
+    border-radius: 1px;
+
+    box-shadow:
+        0 0 15px #e9c46a,
+        0 0 29px #d4a443,
+        0 0 45px rgba(224, 179, 89, 0.5);
+}
+
+/* =================================
+   5. COFRE DEL TESORO
+================================= */
+
+.treasure-chest {
+    width: 450px;
+    height: auto;
+    cursor: pointer;
+    box-shadow: #dbb11a;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.5));
+}
+
+.treasure-chest:hover {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 12px rgba(198, 164, 91, 0.7));
+}
+
