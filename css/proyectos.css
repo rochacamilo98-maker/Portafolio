@@ -33,7 +33,7 @@ h1, h2, h3 {
 ================================= */
 
 .projects-hero {
-    height: 20vh;
+    height: 25vh;
     background: var(--black);
 
     min-height: 0;
@@ -68,7 +68,7 @@ h1, h2, h3 {
 ================================= */
 
 .treasure-map {
-    height: 80vh;
+    height: 75vh;
     min-height: 0;
     overflow: hidden;
 
@@ -221,7 +221,8 @@ h1, h2, h3 {
     position: absolute;
     inset: 0;
 
-    display: flex;
+    place-content: safe center;
+    display: grid;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
@@ -235,6 +236,8 @@ h1, h2, h3 {
     overflow-y: auto;
 
     transition: opacity 0.8s ease;
+    inset: 0;
+    grid-template-columns: repeat(2, 620px);
 }
 
 
@@ -248,8 +251,12 @@ h1, h2, h3 {
 ================================= */
 
 .project-card {
-    width: 220px;
-    min-height: 280px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: min(620px, 90%);
+    flex-shrink: 0;
+    min-height: 480px;
     padding: 20px;
 
     display: flex;
@@ -265,4 +272,81 @@ h1, h2, h3 {
     box-shadow:
         0 0 10px rgba(198, 164, 91, 0.2),
         inset 0 0 15px rgba(198, 164, 91, 0.08);
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("../assets/fonts/terjetas.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+.project-image {
+    position: absolute;
+    z-index: 0;
+}
+
+.project-image img {
+    width: 81%;
+    object-fit: cover;
+}
+
+.project-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    color: var(--black);
+
+    padding-top: 227px;
+}
+
+.project-content h3 {
+    margin-bottom: 8px;
+    /* espaciado entre lineas */
+    max-width: 50%;
+    max-width: 19ch;
+    white-space: nowrap;      /* Impide que el texto salte a una segunda línea */
+    overflow: hidden;         /* Oculta lo que se salga del ancho máximo */
+    text-overflow: ellipsis;
+}
+
+.project-content p {
+    position: absolute;
+    line-height: 1.2;
+    top: 295px;
+    left: 40px;
+    max-width: 32ch;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.project-technologies {
+    position: absolute;
+    top: 400px;
+    left: 179px;
+
+    display: flex;
+    align-items: center;
+    gap: 31px;
+}
+
+.project-technologies img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
 }
