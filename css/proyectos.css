@@ -267,7 +267,7 @@ h1, h2, h3 {
 
     background: rgba(27, 27, 27, 0.92);
     border: 2px solid var(--gold);
-    border-radius: 8px;
+    border-radius: 16px;
 
     box-shadow:
         0 0 10px rgba(198, 164, 91, 0.2),
@@ -337,7 +337,7 @@ h1, h2, h3 {
 
 .project-technologies {
     position: absolute;
-    top: 400px;
+    top: 399px;
     left: 179px;
 
     display: flex;
@@ -349,4 +349,24 @@ h1, h2, h3 {
     width: 32px;
     height: 32px;
     object-fit: contain;
+    border-radius: 5px;
+}
+
+.project-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+
+.project-link img {
+    width: 125px;
+    height: auto;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.project-link img:hover {
+    transform: scale(1.1);
 }

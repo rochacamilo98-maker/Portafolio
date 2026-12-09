@@ -39,6 +39,65 @@ function renderTechnologies(languages, container) {
         : "none";
 }
 
+function createProjectCard(repository, languages) {
+    const card = document.createElement("div");
+    card.classList.add("project-card");
+
+    card.innerHTML = `
+        <div class="project-image">
+            <img src="" alt="Vista previa del proyecto">
+        </div>
+
+        <div class="project-content">
+            <h3></h3>
+            <p></p>
+
+            <div class="project-technologies"></div>
+
+            <a href="" target="_blank" rel="noopener noreferrer" class="project-link">
+                <img src="../assets/imagenes/explorador.png" alt="Explorar repositorio">
+            </a>
+        </div>
+    `;
+
+    card.querySelector("h3").textContent = repository.name;
+const projectImage = card.querySelector(".project-image img");
+
+projectImage.src =
+    `https://raw.githubusercontent.com/${repository.full_name}/main/assets/preview.png`;
+    card.querySelector("p").textContent =
+        repository.description || "Sin descripción disponible.";
+
+    const link = card.querySelector("a");
+    link.href = repository.html_url;
+
+    const technologies = card.querySelector(".project-technologies");
+
+    renderTechnologies(languages, technologies);
+
+    return card;
+}
+
+async function loadProjects() {
+    const inventory = document.getElementById("projectInventory");
+
+    inventory.innerHTML = "";
+
+    const repositories = await getRepositories();
+
+    for (const repository of repositories) {
+
+        // Obtener los lenguajes del repositorio
+        const languages = await getRepositoryLanguages(repository);
+
+        // Crear la ficha
+        const card = createProjectCard(repository, languages);
+
+        // Insertarla en el inventario
+        inventory.appendChild(card);
+    }
+}
+
 const githubUsername = "rochacamilo98-maker";
 
 async function getRepositories() {
@@ -148,3 +207,5 @@ treasureChest.addEventListener("click", () => {
     }, frameDuration);
 
 });
+
+loadProjects();
