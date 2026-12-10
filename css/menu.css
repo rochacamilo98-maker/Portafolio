@@ -1,0 +1,62 @@
+/* CONTENEDOR DEL MENÚ */
+.menu-navegacion {
+    position: fixed;
+    top: 25px;
+    right: 30px;
+    z-index: 1000;
+}
+
+/* BOTÓN */
+.menu-boton {
+    width: 55px;
+    height: 55px;
+
+    background: #25213A;
+    color: white;
+
+    border: 2px solid #D6B66A;
+    border-radius: 12px;
+
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* MENÚ DESPLEGABLE */
+.menu-desplegable {
+    display: none;
+
+    position: absolute;
+    top: 65px;
+    right: 0;
+
+    min-width: 180px;
+
+    background: #25213A;
+    border: 2px solid #D6B66A;
+    border-radius: 12px;
+
+    padding: 10px;
+}
+
+/* MOSTRAR MENÚ */
+.menu-desplegable.activo {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ENLACES */
+.menu-desplegable a {
+    color: white;
+    text-decoration: none;
+
+    padding: 12px;
+
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu-desplegable a:hover {
+    background: #D6B66A;
+    color: #25213A;
+    border-radius: 8px;
+}

@@ -1,0 +1,223 @@
+/* =================================
+   1. CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #030714;
+    --dark: #1b1b1b;
+    --gold: #c6a45b;
+    --gold-light: #e9d8ae;
+    --white: #f5f0e6;
+    --blue: #092049;
+}
+
+body {
+    background: url(../assets/fonts/contacto.jpeg);
+    background-color: var(--blue);
+    color: var(--gold);
+    font-family: 'Eagle Lake', cursive;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Cinzel', serif;
+}
+
+
+/* =================================
+   2. PRESENTACIÓN
+================================= */
+
+.contact-hero {
+    min-height: 38vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 50px 20px;
+
+    background: linear-gradient(
+        rgba(3, 7, 20, 0.55),
+        rgba(3, 7, 20, 0.75)
+    );
+}
+
+.contact-hero-content {
+    max-width: 800px;
+}
+
+.contact-hero h1 {
+    color: var(--gold-light);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 20px;
+}
+
+.contact-hero p {
+    color: var(--white);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   3. SECCIÓN DE CONTACTOS
+================================= */
+
+.contact-main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-section h2,
+.cv-section h2 {
+    color: var(--gold-light);
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.contact-card {
+    min-height: 220px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+    text-decoration: none;
+    background-image: url(../assets/fonts/carta.png);
+    background-size: cover;
+    background-position: center;
+    border: 10px solid rgba(67, 50, 16, 0.5);
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+.contact-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 30px;
+}
+
+.contact-card h3 {
+    color: var(--blue);
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: var(--dark);
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold-light);
+    box-shadow: 0 8px 25px rgba(198, 164, 91, 0.2);
+}
+
+
+/* =================================
+   4. HOJA DE VIDA
+================================= */
+
+.cv-section {
+    margin-top: 90px;
+    padding: 50px 20px;
+
+    text-align: center;
+
+    background: rgba(3, 7, 20, 0.88);
+    border: 1px solid rgba(198, 164, 91, 0.5);
+    border-radius: 12px;
+}
+
+.cv-section h2 {
+    margin-bottom: 20px;
+}
+
+.cv-section p {
+    color: var(--white);
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.cv-button {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    background: var(--gold);
+    color: var(--black);
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.cv-button:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   5. RESPONSIVE
+================================= */
+
+@media (max-width: 650px) {
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-main {
+        padding: 45px 18px;
+    }
+
+    .contact-hero {
+        min-height: 32vh;
+    }
+
+    .contact-section h2,
+    .cv-section h2 {
+        font-size: 1.6rem;
+    }
+
+    .cv-section {
+        margin-top: 55px;
+        padding: 35px 18px;
+    }
+
+    .cv-button {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}

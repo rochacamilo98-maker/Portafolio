@@ -1,19 +1,128 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Contacto</title>
-        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/contacto.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Eagle+Lake&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../css/menu.css">
     </head>
 
     <body>
-        <main>
-            <section class="hero" >
-                <h1>Contacto</h1>
-                <p>Si deseas ponerte en contacto conmigo, puedes enviarme un correo electrónico a la siguiente dirección:</p>
-                <a href="mailto:tu-email@ejemplo.com">tu-email@ejemplo.com</a>  
-            </section>
-        </main>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+<nav class="menu-navegacion">
+
+    <button class="menu-boton" id="menuBoton"
+        aria-label="Abrir menú"
+        aria-expanded="false">
+        ☰
+    </button>
+
+    <div class="menu-desplegable" id="menuDesplegable">
+
+        <a href="../index.html">Inicio</a>
+
+        <a href="sobre-mi.html">Sobre mí</a>
+
+        <a href="proyectos.html">Proyectos</a>
+
+        <a href="habilidades.html">Habilidades</a>
+
+        <a href="contacto.html">Contacto</a>
+
+    </div>
+
+</nav>
+   <!-- PRESENTACIÓN -->
+    <section class="contact-hero">
+
+        <div class="contact-hero-content">
+
+            <h1>Mis contactos</h1>
+
+            <p>
+                Todo gran viaje comienza con una conexión.
+                Aquí puedes encontrar los medios para comunicarte conmigo.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEDIOS DE CONTACTO -->
+    <main class="contact-main">
+
+        <section class="contact-section">
+
+            <h2>Encuéntrame</h2>
+
+            <div class="contact-grid">
+
+                <!-- GITHUB -->
+                <a href="https://github.com/rochacamilo98-maker" class="contact-card" target="_blank"
+                    rel="noopener noreferrer">
+                    <h3>GitHub</h3>
+                    <p>Explora mis proyectos</p>
+                    <img src="../assets/imagenes/sello github.png" alt="GitHub">
+                </a>
+
+                <!-- CORREO -->
+                <a href="mailto:rochacamilo98@gmail.com" class="contact-card">
+                    
+                    <h3>Correo electrónico</h3>
+                    <p>Escríbeme directamente</p>
+                    <img src="../assets/imagenes/sello gmail.png" alt="Correo">
+                </a>
+
+                <!-- LINKEDIN -->
+                <a href="https://www.linkedin.com/in/camilo-rocha-267304416/" class="contact-card" target="_blank"
+                    rel="noopener noreferrer">
+                    
+                    <h3>LinkedIn</h3>
+                    <p>Conoce mi perfil profesional</p>
+                    <img src="../assets/imagenes/sello linkedink.png" alt="LinkedIn">
+                </a>
+
+                <!-- INSTAGRAM -->
+                <a href="https://www.instagram.com/cami_rocha98?fqnt=Z2RuYnl0cWl5bHd5" class="contact-card" target="_blank"
+                    rel="noopener noreferrer">
+                    
+                    <h3>Instagram</h3>
+                    <p>Conversemos directamente</p>
+                    <img src="../assets/imagenes/sello instagram.png" alt="Instagram">
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOJA DE VIDA -->
+        <section class="cv-section">
+
+            <h2>Mi hoja de vida</h2>
+
+            <p>
+                Conoce más sobre mi formación,
+                habilidades y experiencia.
+            </p>
+
+            <a href="../assets/documentos/hoja-de-vida.pdf"
+                class="cv-button" download>
+
+                Descargar hoja de vida
+
+            </a>
+
+        </section>
+
+    </main>
+        <script src="../js/contacto.js"></script>
+        <script src="../js/menu.js"></script>
     </body>
 </html>
