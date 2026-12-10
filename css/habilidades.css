@@ -1,0 +1,511 @@
+/* =================================
+   1. CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #030714;
+    --dark: #1b1b1b;
+    --gold: #c6a45b;
+    --gold-light: #e9d8ae;
+    --white: #f5f0e6;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Eagle Lake', cursive;
+}
+
+h1, h2, h3 {
+    font-family: 'Cinzel', serif;
+}
+
+/* =================================
+   2. PRESENTACIÓN SUPERIOR
+================================= */
+
+.skills-hero {
+    width: 100%;
+    min-height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+
+    text-align: center;
+    padding: 60px 20px;
+
+    background:
+    linear-gradient(
+    rgba(15, 40, 45, 0.45),           
+    rgba(34, 15, 41, 0.85)
+    ),
+    radial-gradient(
+        circle at 15% 25%,
+        rgba(198, 164, 91, 0.25) 1px,
+        transparent 2px
+    ),
+    radial-gradient(
+        circle at 85% 35%,
+        rgba(233, 216, 174, 0.3) 1px,
+        transparent 2px
+    ),
+    radial-gradient(
+        circle at 35% 75%,
+        rgba(198, 164, 91, 0.2) 1px,
+        transparent 2px
+    ),
+    radial-gradient(
+        circle at 70% 80%,
+        rgba(233, 216, 174, 0.25) 1px,
+        transparent 2px
+    ),
+    linear-gradient(
+        rgba(3, 7, 20, 0.45),
+        rgba(3, 7, 20, 0.85)
+    );
+}
+
+.skills-hero-content {
+    max-width: 850px;
+    position: relative;
+    z-index: 1;
+}
+
+.skills-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    color: var(--gold);
+    margin-bottom: 20px;
+
+}
+
+.skills-hero p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--white);
+    background-color: #030714;
+}
+
+
+/* =================================
+   3. NAVEGACIÓN DE HABILIDADES
+================================= */
+
+.skills-explorer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 40px;
+}
+
+/* =================================
+   NAVEGACIÓN CELESTIAL
+================================= */
+
+.skills-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    overflow-x: auto;
+
+    padding: 22px 15px;
+
+    background-image: url(../assets/fonts/cosmos.jpeg);
+
+    border-top: 1px solid rgba(198, 164, 91, 0.35);
+    border-bottom: 1px solid rgba(198, 164, 91, 0.35);
+}
+
+.skills-nav button {
+    position: relative;
+    flex-shrink: 0;
+
+    min-width: 150px;
+    padding: 15px 22px;
+
+    background: rgba(3, 7, 20, 0.65);
+    border: 1px solid var(--gold);
+
+    color: var(--white);
+    font-family: 'Cinzel', serif;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+.skills-nav button:hover {
+    background: rgba(198, 164, 91, 0.2);
+    box-shadow: 0 0 15px rgba(198, 164, 91, 0.35);
+    transform: translateY(-3px);
+}
+
+/* Categoría seleccionada */
+.skills-nav button.active {
+    background: linear-gradient(
+        135deg,
+        #c6a45b,
+        #e9d8ae,
+        #c6a45b
+    );
+
+    color: var(--black);
+    box-shadow: 0 0 18px rgba(198, 164, 91, 0.45);
+}
+
+
+/* =================================
+   4. MÓDULOS DE HABILIDADES
+================================= */
+
+.skills-module {
+    display: none;
+
+    position: relative;
+    width: 100%;
+    height: 1000px;
+
+    padding: 50px;
+
+    background-color: var(--dark);
+    border: 1px solid var(--gold);
+
+    overflow: hidden;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.skills-module.active {
+    display: flex;
+    align-items: center;
+}
+
+
+.skills-module h2 {
+    color: var(--gold);
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+
+
+
+/* =================================
+   5. FONDOS DE CONSTELACIONES
+================================= */
+
+#frontend {
+    background-image:
+        linear-gradient(
+            rgba(51, 59, 81, 0.45),
+            rgba(8, 21, 59, 0.65)
+        ),
+        url("../assets/fonts/frontend.jpeg");
+}
+
+#backend {
+    background-image:
+        linear-gradient(
+            rgba(51, 59, 81, 0.45),
+            rgba(8, 21, 59, 0.65)
+        ),
+        url("../assets/fonts/backend.jpeg");
+}
+
+#tools {
+    background-image:
+        linear-gradient(
+            rgba(51, 59, 81, 0.45),
+            rgba(8, 21, 59, 0.65)
+        ),
+        url("../assets/fonts/herramientas.jpeg");
+}
+
+#design {
+    background-image:
+        linear-gradient(
+            rgba(51, 59, 81, 0.45),
+            rgba(8, 21, 59, 0.65)
+        ),
+        url("../assets/fonts/diseño.jpeg");
+}
+
+/* =================================
+   6. TRANSICIÓN ENTRE MÓDULOS
+================================= */
+
+.skills-module {
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.skills-module.active {
+    opacity: 1;
+}
+
+/* =================================
+   7. HABILIDADES SOBRE CONSTELACIONES
+================================= */
+
+.skills-module-content {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    background: none;
+    border: none;
+    backdrop-filter: none;
+}
+
+/* Cada habilidad se posiciona independientemente */
+.skill-item {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    color: var(--white);
+    cursor: pointer;
+}
+
+/* Tamaño de los iconos SVG */
+.skill-item img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 8px rgba(198, 164, 91, 0.5));
+}
+
+/* =================================
+   POSICIONES DE HABILIDADES
+================================= */
+
+
+/* FRONTEND */
+#frontend .skill-html {
+    --pos-x: 30%;
+    /* mas a la derecha menos a la izquierda */
+    --pos-y: 21%;
+    /* mas a abajo menos arriba */
+}
+
+#frontend .skill-css {
+    --pos-x: 37%;
+    --pos-y: 38%;
+}
+
+#frontend .skill-js {
+    --pos-x: 52%;
+    --pos-y: 42%;
+}
+
+/* BACKEND */
+#backend .skill-python {
+    --pos-x: 53.5%;
+    --pos-y: 35%;
+}
+
+
+/* HERRAMIENTAS */
+#tools .skill-git {
+    --pos-x: 20%;
+    --pos-y: 13%;
+}
+
+#tools .skill-github {
+    --pos-x: 53.5%;
+    --pos-y: 30%;
+}
+
+#tools .skill-vscode {
+    --pos-x: 34.5%;
+    --pos-y: 27.5%;
+}
+
+#tools .skill-word {
+    --pos-x: 73%;
+    --pos-y: 35%;
+}
+
+#tools .skill-excel {
+    --pos-x: 88%;
+    --pos-y: 42%;
+}
+/* DISEÑO */
+#design .skill-sql {
+    --pos-x: 34%;
+    --pos-y: 27%;
+}
+
+#design .skill-ui {
+    --pos-x: 49%;
+    --pos-y: 47%;
+}
+
+#design .skill-canva {
+    --pos-x: 73%;
+    --pos-y: 77%;
+}
+
+
+/* =================================
+ESTILO DE LOS ICONOS SVG
+================================= */
+
+.skill-item {
+    width: 100px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    left: var(--pos-x);
+    top: var(--pos-y);
+}
+
+.skill-item img {
+    width: 55px;
+    height: 55px;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.skill-item span {
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    color: var(--gold-light);
+    text-shadow: 0 0 8px rgba(0, 0, 0, 0.9);
+}
+
+.skill-item:hover {
+    transform: translateY(-5px);
+}
+
+.skill-item:hover img {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 12px var(--gold));
+    background: silver;
+    color: var(--black);
+    transform: translateY(-4px);
+    box-shadow: 0 4px 15px rgba(198, 164, 91, 0.3);
+    border-radius: 50%;
+}
+
+/* =================================
+   DECORACIÓN CELESTIAL DEL ENCABEZADO
+================================= */
+
+.skills-hero {
+    isolation: isolate;
+}
+
+/* Estrellas decorativas */
+.skills-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle, #e9d8ae 1.5px, transparent 2px),
+        radial-gradient(circle, #c6a45b 2px, transparent 3px),
+        radial-gradient(circle, #ffffff 1px, transparent 2px);
+
+    background-size:
+        170px 130px,
+        230px 170px,
+        110px 100px;
+
+    background-position:
+        20px 15px,
+        80px 50px,
+        40px 70px;
+
+    opacity: 0.8;
+}
+
+/* Separador dorado */
+.skills-hero::after {
+    content: "";
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: min(500px, 75%);
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--gold),
+        var(--gold-light),
+        var(--gold),
+        transparent
+    );
+
+    box-shadow: 0 0 12px rgba(198, 164, 91, 0.8);
+    z-index: 2;
+}
+
+/* =================================
+   DECORACIONES DEL TÍTULO
+================================= */
+
+.skills-hero-content {
+    position: relative;
+}
+
+/* Configuración general */
+.skills-hero-content span {
+    position: absolute;
+    top: -50px;
+
+    width: 200px;
+    height: 200px;
+}
+
+.skills-hero-content span img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    z-index: 0;
+}
+
+/* Estrella izquierda */
+.estrella-izquierda {
+    left: -90px;
+}
+
+.estrella-derecha img {
+    transform: scaleX(-1);
+}
+
+/* Estrella derecha */
+.estrella-derecha {
+    right: -90px;
+}
