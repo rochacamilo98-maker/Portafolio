@@ -8,8 +8,34 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Eagle+Lake&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="../css/sobre_mi.css">
+        <link rel="stylesheet" href="../css/menu.css">
     </head>
     <body>
+        <!-- MENÚ DE NAVEGACIÓN -->
+<nav class="menu-navegacion">
+
+    <button class="menu-boton" id="menuBoton"
+        aria-label="Abrir menú"
+        aria-expanded="false">
+        ☰
+    </button>
+
+    <div class="menu-desplegable" id="menuDesplegable">
+
+        <a href="../index.html">Inicio</a>
+
+        <a href="sobre-mi.html">Sobre mí</a>
+
+        <a href="proyectos.html">Proyectos</a>
+
+        <a href="habilidades.html">Habilidades</a>
+
+        <a href="contacto.html">Contacto</a>
+
+    </div>
+
+</nav>
+
         <main class="diary-scene">
             <div class="diary">
 
@@ -29,11 +55,10 @@
                 <div class="diary-intro">
                     <h3>Una historia por contar...</h3>
 
-                    <p>
-                        Todo gran viaje comienza con una historia.
-                        Esta es una pequeña mirada a quien se encuentra
-                        detrás de cada proyecto, cada idea y cada creación.
-                    </p>
+                    <p>Mi nombre es Camilo Rocha, aprendiz de Tecnólogo en Análisis y Desarrollo de Software (ADSO) del SENA.</p>
+                    <p>Me apasiona la tecnología, la programación y la creación de programas y soluciones digitales. Disfruto explorar y enfrentar desafíos transformando ideas en proyectos funcionales.</p>
+
+            
                 </div>
 
             </div>
@@ -44,9 +69,14 @@
         <div class="diary-page right-pages">
 
             <div class="diary-content">
+                <div class="diary-intro">
+                <p>Actualmente me encuentro en búsqueda de una oportunidad de contrato de aprendizaje para patocinio a espera de mi etapa productiva, donde pueda aplicar mis conocimientos, adquirir experiencia y continuar creciendo profesionalmente.</p>
+                <h3>Preparando el viaje...</h3>
+                <p><strong>Formación tecnológica</strong></p>
+                <p>Tecnólogo en Análisis y Desarrollo de Software(ADSO).</p>
+                <p>Si deseas conocerme más, puedes descargar mi <a href="../assets/documents/hoja-de-vida.pdf" download="CV-Camilo-Rocha.pdf">hoja de vida aquí.</a></p>
 
-                <p>Aquí irá el siguiente contenido</p>
-
+                </div>
             </div>
 
         </div>
@@ -68,6 +98,7 @@
 </div>
         </main>
         <script src="../js/sobre_mi.js"></script>
+        <script src="../js/menu.js"></script>
     </body>
 
 </html>
